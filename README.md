@@ -38,15 +38,15 @@ A `.github/workflows/ci.yml` GitHub Actions pipeline minden Pull Requestnél és
 3. buildeli a Docker image-et,
 4. csak a `main` ágon: bejelentkezik a Docker Hubra, és pusholja az image-et.
 
-**Registry:** Docker Hub – https://hub.docker.com/r/<zoli23>/hello-devops
+**Registry:** Docker Hub – https://hub.docker.com/r/zoli23/hello-devops
 
-**Image:** `<zoli23>/hello-devops`, tagek: `latest` és a commit SHA
+**Image:** `zoli23/hello-devops`, tagek: `latest` és a commit SHA
 
 Lehúzás és futtatás a registryből:
 
 ```
-docker pull <zoli23>/hello-devops:latest
-docker run -p 8080:8080 <zoli23>/hello-devops:latest
+docker pull zoli23/hello-devops:latest
+docker run -p 8080:8080 zoli23/hello-devops:latest
 ```
 
 Az oldal ezután elérhető: http://localhost:8080
