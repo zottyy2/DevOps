@@ -18,13 +18,13 @@ A build ellenőrzi a `src/index.html` fájlt, és a kész oldalt a `dist/index.h
 Image buildelése:
 
 ```
-docker build -t hello-devops:v1 .
+docker build -t devops:v1 .
 ```
 
 Futtatás:
 
 ```
-docker run -p 8080:8080 hello-devops:v1
+docker run -p 8080:8080 devops:v1
 ```
 
 Az oldal ezután elérhető: http://localhost:8080
